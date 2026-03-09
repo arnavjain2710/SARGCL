@@ -1,0 +1,34 @@
+Using device: cuda:6
+Loading data...
+
+==============================
+--- Class Filtering Step ---
+Original class distribution in training data:
+label
+informative        6345
+not_informative    3256
+Name: count, dtype: int64
+Classes being kept for training and evaluation: ['informative', 'not_informative']
+
+Training samples after filtering: 9601
+Validation samples after filtering: 1573
+Test samples after filtering: 1534
+==============================
+
+Proceeding with 2 classes: ['informative', 'not_informative']
+Starting training...
+Epoch 1/20 [Training]:   0%|          | 0/1201 [00:00<?, ?it/s]Epoch 1/20 [Training]:   0%|          | 0/1201 [00:01<?, ?it/s]
+Traceback (most recent call last):
+  File "/home/nagendra/crisis/Ablations/TextOnly/train.py", line 514, in <module>
+    main()
+  File "/home/nagendra/crisis/Ablations/TextOnly/train.py", line 471, in main
+    train_loop(
+  File "/home/nagendra/crisis/Ablations/TextOnly/train.py", line 270, in train_loop
+    loss.backward()
+  File "/home/nagendra/anaconda3/envs/cya/lib/python3.10/site-packages/torch/_tensor.py", line 626, in backward
+    torch.autograd.backward(
+  File "/home/nagendra/anaconda3/envs/cya/lib/python3.10/site-packages/torch/autograd/__init__.py", line 347, in backward
+    _engine_run_backward(
+  File "/home/nagendra/anaconda3/envs/cya/lib/python3.10/site-packages/torch/autograd/graph.py", line 823, in _engine_run_backward
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+RuntimeError: element 0 of tensors does not require grad and does not have a grad_fn
